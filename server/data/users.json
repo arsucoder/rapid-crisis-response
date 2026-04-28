@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1777349778145",
+    "name": "Test Manager",
+    "email": "manager@example.com",
+    "password": "$2a$10$8RQeGsovDgDRNnxHNABUnu9Dmjek8FhTgtQjUgjVesDipGYVTcjAq",
+    "role": "manager"
+  },
+  {
+    "id": "1777350609176",
+    "name": "Browser Test",
+    "email": "browsertest@example.com",
+    "password": "$2a$10$ErrheG2HhG0YDrVYDhJHku.lO7Kd05fD/e4eripnMw.uhpDjxU6yi",
+    "role": "staff"
+  },
+  {
+    "id": "1777350694085",
+    "name": "arsu",
+    "email": "techgianting@gmail.com",
+    "password": "$2a$10$gFPNRJLiM52KNCpZPJK/9OHgnzJPjUnhvNDFUnIrvVYPJBptztJ0W",
+    "role": "staff"
+  },
+  {
+    "id": "1777351044100",
+    "name": "baap",
+    "email": "father@gmail.com",
+    "password": "$2a$10$5FW31yVmUVKlVVj1FYE0teBlG.xsRv4djLiRH3I70pdeuFlvK49m.",
+    "role": "manager"
+  }
+]

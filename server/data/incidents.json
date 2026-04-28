@@ -1,0 +1,36 @@
+[
+  {
+    "id": "1777349778248",
+    "title": "Lobby medical emergency",
+    "description": "Guest collapsed near the front desk and needs medical support.",
+    "category": "Medical",
+    "location": "Main Lobby",
+    "priority": "High",
+    "status": "Reported",
+    "contactName": "Front Desk Lead",
+    "contactPhone": "555-0100",
+    "image": "",
+    "createdBy": "1777349778145",
+    "createdByName": "Test Manager",
+    "createdByRole": "manager",
+    "createdAt": "2026-04-28T04:16:18.248Z",
+    "updatedAt": "2026-04-28T04:16:18.248Z"
+  },
+  {
+    "id": "1777351299143",
+    "title": "Murder ",
+    "description": "abbc",
+    "category": "Security",
+    "location": "6th floor , romm 7008",
+    "priority": "High",
+    "status": "Reported",
+    "contactName": "Joginder singh",
+    "contactPhone": "9898989898",
+    "image": "",
+    "createdBy": "1777350694085",
+    "createdByName": "arsu",
+    "createdByRole": "staff",
+    "createdAt": "2026-04-28T04:41:39.143Z",
+    "updatedAt": "2026-04-28T04:41:39.143Z"
+  }
+]
